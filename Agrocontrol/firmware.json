@@ -1,7 +1,7 @@
 {
-  "version": 4,
+  "version": 5,
   "url": "https://raw.githubusercontent.com/valevvalex/allOTA/main/Agrocontrol/AgroControlAI.ino.bin",
-  "sha256": "a6366ab8fd620cb2769127fc73e97789b9bd8c108713bc33ead7f60148bb10f5",
+  "sha256": "fea46cd061fc6ff3a8e6fd705cc9035a1ab950e376a9c7669f935a7183e69336",
   "size": 1358256,
-  "sig": "3046022100d88b2f245c19dcbaea30ddc15d3dbc7d5ae42b0e5e8bc908077577f633103cb6022100bcc04041b4805e6d296f68cddbea9afa4e50ce65ee0aeabef554754add98178a"
+  "sig": "3045022002b60706862f9e5f01cfee1964663fa7ec91f5a426809afc4c89b6e80dd5db03022100e4918dc5e8515fc059ad7b8b0f12c73c75d60eb09173ef16dd4ed7ec7ad0374e"
 }
