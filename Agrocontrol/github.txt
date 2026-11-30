@@ -1,0 +1,18 @@
+https://raw.githubusercontent.com/valevvalex/allOTA/main/Agrocontrol/firmware.json
+
+https://github.com/valevvalex/allOTA
+
+В папка Agrocontrol засега има само readme.md. Докато не качиш там firmware.json и .bin файла, контролерът ще показва „грешка при проверка (HTTP 404)“.
+
+Как да публикуваш нова версия:
+
+Вдигаш FW_VERSION, например на 3, компилираш и експортираш .bin.
+Качваш AgroControlAI.ino.bin в папка Agrocontrol.
+Подписваш го с sign_firmware.py. В "url" на манифеста слагаш адреса на файла: https://raw.githubusercontent.com/valevvalex/allOTA/main/Agrocontrol/AgroControlAI.ino.bin.
+python sign_firmware.py sign AgroControlAI.ino.bin --ino AgroControlAI.ino --url https://raw.githubusercontent.com/valevvalex/allOTA/main/Agrocontrol/AgroControlAI.ino.bin
+Качваш получения firmware.json в същата папка.
+
+https://github.com/valevvalex/allOTA
+
+Tools > Partition Scheme: след смяна на платката провери отново, че е Minimal SPIFFS (1.9MB APP with OTA). Иначе пак ще излезе „Sketch too big“, а при грешна схема и статистиката ще се изтрие.
+
